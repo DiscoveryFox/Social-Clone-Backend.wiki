@@ -22,3 +22,14 @@ The file you want to select must be in a valid `json` format. The file must incl
   "pool_size": <size of connectionpool>
 }
 ```
+
+# storage.py
+```python
+class Database:
+    def __init__(self, db_config: dict | str) -> None:
+        """
+        Establishes the connection to the MySQL database.
+        """
+        pass
+```
+
